@@ -2,7 +2,7 @@
 [UC San Diego - Coursera](https://www.coursera.org/learn/graphs)
   
 
-### Module 1+2: Definitions
+### Definitions
 
 - Objects: Vertices (sing. Vertex) = Nodes  
 - Relations: Edges  
@@ -65,6 +65,38 @@ Every DAG has a sink, i.e. one or more last nodes.
 Is a DAG connected? No  
 Instead, in a directed graph, 2 nodes are connected only if there is a path from one to the other and viceversa, so some cycle.  
   
+  
+### Trees  
+  
+If any of this conditions is true, then the graph is a tree:  
+- a connected graph without cycles  
+- a connected graph on n vertices and (n-1) edges  
+- has a unique simple path between every pair of vertices  
+  
+Suppose the roads of your country have been destroyed, and you want to re-build some connection between the major cities in the cheapest way possible. This is where the concept of minimum spanning tree can be useful:  
+- A **spanning tree** of a graph, is a subgraph which is a tree AND contains all vertices of the graph  
+- The **minimum spanning tree** is the spanning tree of the smallest weight  
+  
+<img width="541" height="431" alt="image" src="https://github.com/user-attachments/assets/5f9c3ec9-f270-44eb-9687-688880142e6e" />  
+  
+Kruskal's algorithm easily finds the minimum spanning tree:  
+- start with a Vertex and move on the edge with the smallest weight that doesn't create a cycle; repeat.   
+  
+
+### Bipartite Graphs  
+
+A graph is bipartite if the graph can be divided into 2 sets such that:  
+- every edge in the graph connects one vertex of one set to a vertex of the other set  
+- no edge connects vertices of the same set  
+    
+These are useful when you want to assign members of one group to resources in the other group, i.e. assign students to classes.  
+
+<img width="552" height="257" alt="image" src="https://github.com/user-attachments/assets/9d864cce-b899-4051-a10a-40a4cf9810c1" />  
+  
+  
+
+
+
 
 
 
