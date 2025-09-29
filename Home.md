@@ -88,15 +88,38 @@ Kruskal's algorithm easily finds the minimum spanning tree:
 A graph is bipartite if the graph can be divided into 2 sets such that:  
 - every edge in the graph connects one vertex of one set to a vertex of the other set  
 - no edge connects vertices of the same set  
+
+As a consequence, a bipartite graph can only have cycles of even length
     
-These are useful when you want to assign members of one group to resources in the other group, i.e. assign students to classes.  
+Bipartite graphs are useful i.e. when you want to assign members of one group to resources in the other group, i.e. assign students to classes.  
 
 <img width="552" height="257" alt="image" src="https://github.com/user-attachments/assets/9d864cce-b899-4051-a10a-40a4cf9810c1" />  
   
+To understabd how, let's add 2 more concepts:  
+- a **matching** is a set of edges without common vertices  
+- a **maximal matching** is a matching that cannot be extended to a larger one, like a pareto-efficient situation, or a local maximum.  
+- a **maximum matching** is a matching of the largest size, or a global maximum.
+
+In the students / rooms problem, it is used to solve the problem of assigning the desired room to the maximum amount of students.  
+= find the maximum matching in the graph above.  
+We often want a matching that covers all vertices of one side, i.e. all students, or all rooms, depending on the goal.
+  
+<img width="260" height="335" alt="Screenshot 2025-09-29 at 16 05 05" src="https://github.com/user-attachments/assets/4ba78bf4-e20e-45aa-94c3-794b9caef58d" />  
+  
+**Hall's theorem** helps us understand if we can find a matching that covers all vertices of one side:
+- given that a **neighborhood** of a set of vertices is all vertices connected to at least one of them
+- all vertices on one side are covered if, for every subset of it (i.e. 1 vertex, 2, 3 or all of them) there is a neighbor that is greater than or equal to the size of the subset, in other words, every possible subgroup always finds at least an option on the other side.  
+This helps an angorithm check if the problem can be solved, i.e. in the rooms problem, this subset shows that we cannot satisfy all students:  
+<img width="293" height="336" alt="image" src="https://github.com/user-attachments/assets/e4be5d4d-0d9d-4382-8218-46cc0d830c80" />
   
 
+### Planar Graphs 
 
-
-
+When you design a microchip, or train line, you usually have to manage many connections and don't want connections to cross each other.  
+  
+<img width="341" height="227" alt="image" src="https://github.com/user-attachments/assets/86e7c39c-ace9-4127-90ea-52319bed8e92" />  
+    
+<img width="434" height="402" alt="image" src="https://github.com/user-attachments/assets/45a4d232-a60e-45a9-bce3-b968514085f5" />  
+  
 
 
