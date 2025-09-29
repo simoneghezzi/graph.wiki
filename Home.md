@@ -2,7 +2,7 @@
 [UC San Diego - Coursera](https://www.coursera.org/learn/graphs)
   
 
-### Module 1: What are Graphs?
+### Module 1+2: Definitions
 
 - Objects: Vertices (sing. Vertex) = Nodes  
 - Relations: Edges  
@@ -21,11 +21,19 @@ Graphs that allow one way only are caled *directed*, and their edges are called 
 Important: graphs can be disentangled, meaning you can draw them in different ways, but simpler is usually better:
 <img width="485" height="303" alt="image" src="https://github.com/user-attachments/assets/f69e0da3-2ef3-4eae-9976-ec11c6682f03" />
   
+The **degree** of a vertex is the amount of edges incident to (=touching) it. In the case of directed graphs, you have 2 degrees: **indegree** and **outdegree**.  
+  
+  
+
+
 - A **walk** is a sequence of edges where each (except from the first one) starts with a node where the previous edge ended. A walk can take the same edge several times. The length of a walk is the number of edges.  
 - A **path** is a walk where all edges are distinct (although a path can go to the same vertex sevral times).  
 - A **simple path** is a path where all vertices are distinct.  
+- An **eulerian path** is a path that visits every edge of the graph exactly once
 - A **cycle** is a path where the first and last vertices are the same. (see how it's still a path, so all edges are distinct)  
 - A **simple cycle** is a cycle where all vertices exctept first and last are distinct.  
+- An **eulerian cycle** is a cycle that visits every **edge** of the graph exactly once
+- A **hemiltonian cycle** is a cycle that visits every **vertex** of the graph exactly once
 - A graph is **connected** if there is a path between every pair of its vertices
 - A **connected component** is the maximum connected graph within a graph
 - A **complete graph** is when every vertex is connected to all other vertices.
@@ -40,7 +48,6 @@ Important: graphs can be disentangled, meaning you can draw them in different wa
 
 i.e. tree:  
 <img width="376" height="234" alt="image" src="https://github.com/user-attachments/assets/bf62c796-f012-4f8d-8df6-c2eb875d7c7c" />  
-
   
 not a tree:   
 <img width="379" height="247" alt="image" src="https://github.com/user-attachments/assets/9f04ee15-3e9a-41eb-989e-c8fee5256d5b" />  
@@ -48,8 +55,6 @@ not a tree:
 In a tree you can define one node as the root, and then shape the tree as a pyramid with the root at the top:  
 <img width="588" height="362" alt="image" src="https://github.com/user-attachments/assets/384dec51-e421-4d0e-a430-462c97e34931" />  
   
-  
-### Module 2: Cycles  
   
 - A **DAG** (directed acyclic graph) is a directed graph with no cycles in it.  
 In this example, on the left is a DAG, on the right a directed graph with a cycle:  
@@ -60,5 +65,6 @@ Every DAG has a sink, i.e. one or more last nodes.
 Is a DAG connected? No  
 Instead, in a directed graph, 2 nodes are connected only if there is a path from one to the other and viceversa, so some cycle.  
   
+
 
 
