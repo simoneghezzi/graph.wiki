@@ -115,11 +115,27 @@ This helps an angorithm check if the problem can be solved, i.e. in the rooms pr
 
 ### Planar Graphs 
 
+A graph is planar if it can be drawn without intersecting edges. So if you untabgle a graph you can make it sometimes planar.
+
 When you design a microchip, or train line, you usually have to manage many connections and don't want connections to cross each other.  
   
 <img width="341" height="227" alt="image" src="https://github.com/user-attachments/assets/86e7c39c-ace9-4127-90ea-52319bed8e92" />  
     
 <img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/45a4d232-a60e-45a9-bce3-b968514085f5" />  
+  
+This graph is planar...  
+<img width="292" height="221" alt="image" src="https://github.com/user-attachments/assets/c9f6faae-d572-4222-b894-99d8390e2a2a" />
+  
+..because it can ne drawn like this:  
+<img width="298" height="260" alt="image" src="https://github.com/user-attachments/assets/7dc5fb36-f956-4600-a339-549f1e55600b" />  
+  
+**Maps are always planar graphs**: in this example, we connect neighbouring countries:  
+<img width="260" height="351" alt="image" src="https://github.com/user-attachments/assets/30739dba-a4d3-450a-b0dd-e290b265ac15" />
+  
+There are ways to calculate if a graph is planar, based on the type, number of vertices and edges.  
+  
+ 
+
   
 
 
