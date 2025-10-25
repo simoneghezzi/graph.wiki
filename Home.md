@@ -114,7 +114,7 @@ This helps an angorithm check if the problem can be solved, i.e. in the rooms pr
 
 ### Planar Graphs 
 
-A graph is planar if it can be drawn without intersecting edges. So if you untabgle a graph you can make it sometimes planar.
+A graph is planar if it can be drawn without intersecting edges. So if you untangle a graph you can make it sometimes planar.
 
 When you design a microchip, or train line, you usually have to manage many connections and don't want connections to cross each other.  
   
