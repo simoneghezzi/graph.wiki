@@ -78,7 +78,7 @@ Suppose the roads of your country have been destroyed, and you want to re-build 
   
 <img width="541" height="431" alt="image" src="https://github.com/user-attachments/assets/5f9c3ec9-f270-44eb-9687-688880142e6e" />  
   
-Kruskal's algorithm easily finds the minimum spanning tree:  
+**Kruskal's algorithm** easily finds the minimum spanning tree:  
 - start with a Vertex and move on the edge with the smallest weight that doesn't create a cycle; repeat.   
   
 
@@ -94,7 +94,7 @@ Bipartite graphs are useful i.e. when you want to assign members of one group to
 
 <img width="552" height="257" alt="image" src="https://github.com/user-attachments/assets/9d864cce-b899-4051-a10a-40a4cf9810c1" />  
   
-To understabd how, let's add 2 more concepts:  
+To understand how, let's add 2 more concepts:  
 - a **matching** is a set of edges without common vertices  
 - a **maximal matching** is a matching that cannot be extended to a larger one, like a pareto-efficient situation, or a local maximum.  
 - a **maximum matching** is a matching of the largest size, or a global maximum.
