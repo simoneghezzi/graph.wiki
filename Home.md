@@ -62,8 +62,9 @@ In this example, on the left is a DAG, on the right a directed graph with a cycl
 
 The citation graph, where one paper cites another, must be a DAG because a paper must be written before the other, so only the later can cite the previous. Page Rank from google is not a DAG instead, because 2 pages can link to each other.  
 Every DAG has a sink, i.e. one or more last nodes.
-Is a DAG connected? No  
-Instead, in a directed graph, 2 nodes are connected only if there is a path from one to the other and viceversa, so some cycle.  
+Is a DAG connected?
+No: 2 nodes are connected only if there is a path from one to the other and viceversa; instead, a DAG is directed, so there can be points, from which you cannot go back, and there are no cycles in a DAG, so no other way to go back.
+However, to check if a DAG has a path to all vertices, we use the concept of **weakly connected**, which means that, if we ignore edge directions, it is connected. 
   
   
 ### Trees  
