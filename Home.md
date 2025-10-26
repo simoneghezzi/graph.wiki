@@ -158,10 +158,10 @@ In a bipartite graph: 2:
  
 Applications of graph coloring include scheduling (courses, flights, taxis, etc.), sudoku, and, in general, allocation of scarce resources, for example:
 - given n students and m exams, students cannot make 2 exams in the same day. How many days do I need to do all the exams? You can draw a graph connecting exams that have 1 or more students taking both. Then the chromatic number is the number of days:  
-<img width="565" height="293" alt="image" src="https://github.com/user-attachments/assets/f628660e-5b23-4035-a82b-8ff341fe832b" />
+<img width="280" height="145" alt="image" src="https://github.com/user-attachments/assets/f628660e-5b23-4035-a82b-8ff341fe832b" />
 
 - Bandwidth allocation: you need to allocate wireless radio bands to different locations, so that stations that are near to each other use a different band to not cause interference. You can build a graph connecting the stations that are close to each other. The colors of this graph will give you the different bands to use:  
-<img width="584" height="357" alt="image" src="https://github.com/user-attachments/assets/03d4750a-3c02-4d55-a8b1-3793f3f154ce" />
+<img width="290" height="180" alt="image" src="https://github.com/user-attachments/assets/03d4750a-3c02-4d55-a8b1-3793f3f154ce" />
 
 
 
