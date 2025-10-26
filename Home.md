@@ -135,6 +135,26 @@ This graph is planar...
   
 There are ways to calculate if a graph is planar, based on the type, number of vertices and edges.  
   
+**The Four-Color Theorem (4CT)**: every planar graph (so every map) can be colored using 4 colors or less, so that no vertex is the same color as its neighbours.   
+This is of course not the case for non-planar graphs, which can require more colors.  
+This minimum amount of colors is called the **chromatic number**:  
+so the chromatic number of a planar graph is 4; here below are examples of graphs with chromatic numbers of 2 and 3:  
+
+<img width="160" height="150" alt="image" src="https://github.com/user-attachments/assets/da6eb9c2-d95b-4184-9137-30b538e50d73" />
+<img width="320" height="51" alt="image" src="https://github.com/user-attachments/assets/934e50c3-7858-4cc1-9a88-7b179936b303" />
+ 
+In a full graph, the chromatic number is equal to the amount of vertices:  
+<img width="165" height="139" alt="image" src="https://github.com/user-attachments/assets/e09e4521-5682-4a5e-a458-53ff24a233e8" />
+
+In a path graph, as seen above, 2:  
+<img width="320" height="51" alt="image" src="https://github.com/user-attachments/assets/934e50c3-7858-4cc1-9a88-7b179936b303" />
+
+In a cycle: 2 if vertices are even, 3 if odd:  
+<img width="170" height="135" alt="image" src="https://github.com/user-attachments/assets/de592272-e2db-4dca-acaa-9971ea90fbc0" />
+<img width="170" height="145" alt="image" src="https://github.com/user-attachments/assets/b8726d97-e84d-493e-8434-a3d93c58a4dc" />
+  
+In a bipartite graph: 2:  
+<img width="147" height="134" alt="image" src="https://github.com/user-attachments/assets/1e949572-a0c9-4542-9b9f-58f65b4be644" />
  
 
   
