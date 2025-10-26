@@ -135,6 +135,8 @@ This graph is planar...
   
 There are ways to calculate if a graph is planar, based on the type, number of vertices and edges.  
   
+### Graph coloring  
+
 **The Four-Color Theorem (4CT)**: every planar graph (so every map) can be colored using 4 colors or less, so that no vertex is the same color as its neighbours.   
 This is of course not the case for non-planar graphs, which can require more colors.  
 This minimum amount of colors is called the **chromatic number**:  
@@ -163,6 +165,8 @@ Applications of graph coloring include scheduling (courses, flights, taxis, etc.
 - Bandwidth allocation: you need to allocate wireless radio bands to different locations, so that stations that are near to each other use a different band to not cause interference. You can build a graph connecting the stations that are close to each other. The colors of this graph will give you the different bands to use:  
 <img width="290" height="180" alt="image" src="https://github.com/user-attachments/assets/03d4750a-3c02-4d55-a8b1-3793f3f154ce" />
 
-
+### Cliques  
+  
+..
 
 
