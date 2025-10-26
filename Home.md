@@ -78,7 +78,7 @@ Suppose the roads of your country have been destroyed, and you want to re-build 
 - A **spanning tree** of a graph, is a subgraph which is a tree AND contains all vertices of the graph  
 - The **minimum spanning tree** is the spanning tree of the smallest weight  
   
-<img width="541" height="431" alt="image" src="https://github.com/user-attachments/assets/5f9c3ec9-f270-44eb-9687-688880142e6e" />  
+<img width="421" height="331" alt="image" src="https://github.com/user-attachments/assets/5f9c3ec9-f270-44eb-9687-688880142e6e" />  
   
 **Kruskal's algorithm** easily finds the minimum spanning tree:  
 - start with a Vertex and move on the edge with the smallest weight that doesn't create a cycle; repeat.   
@@ -94,7 +94,7 @@ As a consequence, a bipartite graph can only have cycles of even length
     
 Bipartite graphs are useful i.e. when you want to assign members of one group to resources in the other group, i.e. assign students to classes.  
 
-<img width="552" height="257" alt="image" src="https://github.com/user-attachments/assets/9d864cce-b899-4051-a10a-40a4cf9810c1" />  
+<img width="452" height="207" alt="image" src="https://github.com/user-attachments/assets/9d864cce-b899-4051-a10a-40a4cf9810c1" />  
   
 To understand how, let's add 2 more concepts:  
 - a **matching** is a set of edges without common vertices  
@@ -105,7 +105,7 @@ In the students / rooms problem, it is used to solve the problem of assigning th
 = find the maximum matching in the graph above.  
 We often want a matching that covers all vertices of one side, i.e. all students, or all rooms, depending on the goal.
   
-<img width="260" height="335" alt="Screenshot 2025-09-29 at 16 05 05" src="https://github.com/user-attachments/assets/4ba78bf4-e20e-45aa-94c3-794b9caef58d" />  
+<img width="200" height="265" alt="Screenshot 2025-09-29 at 16 05 05" src="https://github.com/user-attachments/assets/4ba78bf4-e20e-45aa-94c3-794b9caef58d" />  
   
 **Hall's theorem** helps us understand if we can find a matching that covers all vertices of one side:
 - given that a **neighborhood** of a set of vertices is all vertices connected to at least one of them
