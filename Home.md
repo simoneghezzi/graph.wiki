@@ -139,7 +139,7 @@ There are ways to calculate if a graph is planar, based on the type, number of v
 
 **The Four-Color Theorem (4CT)**: every planar graph (so every map) can be colored using 4 colors or less, so that no vertex is the same color as its neighbours.   
 This is of course not the case for non-planar graphs, which can require more colors.  
-This minimum amount of colors is called the **chromatic number**:  
+This **minimum amount of colors** is called the **chromatic number**:  
 so the chromatic number of a planar graph is 4; here below are examples of graphs with chromatic numbers of 2 and 3:  
 
 <img width="160" height="150" alt="image" src="https://github.com/user-attachments/assets/da6eb9c2-d95b-4184-9137-30b538e50d73" />
@@ -168,10 +168,10 @@ Applications of graph coloring include scheduling (courses, flights, taxis, etc.
 ### Cliques  
 We use the exampe of social graphs, where 2 vertices know each other is they are connected with each other (with a bi-directionsl edge).  
 A clique is a full graph inside a graph: a sub-set where each vertex is connected to all the others, i.e. a group of friends that know each other.  
-It can be useful to find the **maximum clique** within a graph:  
+It can be useful to find the **maximum clique** = *clique number* within a graph:  
 <img width="330" height="250" alt="image" src="https://github.com/user-attachments/assets/fd029262-bc68-40dd-bb27-da0c60c9373e" />  
   
-In the same graph, it can also be useful to find the maximum **independent set** = the biggest group of strangers, who don't know each other = each vertex is not connected to any of the others within that sub-set of the graph.  
+In the same graph, it can also be useful to find the maximum **independent set** = *independence number* = the biggest group of strangers, who don't know each other = each vertex is not connected to any of the others within that sub-set of the graph.  
 <img width="320" height="240" alt="image" src="https://github.com/user-attachments/assets/863d382f-5479-412d-9eb7-d84e44b87ec1" />  
 
 Their relation is that one of the complement of the other:  
@@ -179,6 +179,35 @@ The maximum clique (or any clique) in a graph, corresponds to the maximum (or an
 i.e. if an edge exists in a graph, it doesn't exist in its complement, and vice-versa.  
 <img width="350" height="165" alt="image" src="https://github.com/user-attachments/assets/2b36ebfb-2e8e-40cf-8caa-7aad816f9004" />  
   
+Do you see the connection between independent sets and graph coloring?
+Each vertex with a certain color has no connections woth the other vertices of the same color: so **each color forms an independent set** within the graph.  
+<img width="185" height="180" alt="image" src="https://github.com/user-attachments/assets/1d0fd946-0dc7-4043-a2d8-424b0fb9548d" />  
+  
+We can also prove the following theorem:
+chromatic number x independence number >= vertices
+minimum different colors x maximum independence set >= vertices
+
+And **Mantel's theorem**:
+If no triangles (=cliques of size 3), then a graph with n vertices has at most: floor(n square / 4) edges
+where floor means that you round an eventual number with a comma, to the lower integer.
+  i.e. 12 vertices, no triangles --> 12 square /4 = 144/4 = 36  
+  In this case, this would be a bipartite graph.  
+
+Turan's theorem is general and allows larger cliques:
+if no cliques of size r+1, then a graph with n vertices has at most: (1 - 1/r)(n square / 2) edges
+  i.e. 12 vertices, no triangles = r=2 --> (1-1/2)(144/2) = 1/2(72) = 36  
+
+And **Ramsey's number**:  
+A large enough graph always contains a clique or an independent set, whose size grows with the size of the graph.
+More precise definition: the minimum number of vertices, so that, no matter the edges, you have a clique of size x or an independent set of size y.  
+In particular: 
+R(3, 3) = 6 --> a graph with 6 vertices will always contain a clique of size 3 or an indipendent set of size 3.
+R(4, 4) = 18 --> 18 vertices mean a clique of 3 or I.s. of 3.
+This rule can be generalized, even if the exact number of Ramsey number cannot be calculated yet.
+
+
+
+
 
 
 
