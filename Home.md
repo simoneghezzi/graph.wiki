@@ -120,9 +120,9 @@ A graph is planar if it can be drawn without intersecting edges. So if you untan
 
 When you design a microchip, or train line, you usually have to manage many connections and don't want connections to cross each other.  
   
-<img width="341" height="227" alt="image" src="https://github.com/user-attachments/assets/86e7c39c-ace9-4127-90ea-52319bed8e92" />  
+<img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/86e7c39c-ace9-4127-90ea-52319bed8e92" />  
     
-<img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/45a4d232-a60e-45a9-bce3-b968514085f5" />  
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/45a4d232-a60e-45a9-bce3-b968514085f5" />  
   
 This graph is planar...  
 <img width="292" height="221" alt="image" src="https://github.com/user-attachments/assets/c9f6faae-d572-4222-b894-99d8390e2a2a" />
