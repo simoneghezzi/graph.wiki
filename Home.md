@@ -23,9 +23,8 @@ Important: graphs can be disentangled, meaning you can draw them in different wa
   
 The **degree** of a vertex is the amount of edges incident to (=touching) it. In the case of directed graphs, you have 2 degrees: **indegree** and **outdegree**.  
   
+Many definitions use minimum/maximum or minimal/maximal: typically the first is the absolute, the second is the local optimum.  
   
-
-
 - A **walk** is a sequence of edges where each (except from the first one) starts with a node where the previous edge ended. A walk can take the same edge several times. The length of a walk is the number of edges.  
 - A **path** is a walk where all edges are distinct (although a path can go to the same vertex sevral times).  
 - A **simple path** is a path where all vertices are distinct.  
@@ -203,10 +202,16 @@ More precise definition: the minimum number of vertices, so that, no matter the 
 In particular: 
 R(3, 3) = 6 --> a graph with 6 vertices will always contain a clique of size 3 or an indipendent set of size 3.
 R(4, 4) = 18 --> 18 vertices mean a clique of 3 or I.s. of 3.
-This rule can be generalized, even if the exact number of Ramsey number cannot be calculated yet.
+This rule can be generalized, even if the exact number of Ramsey number cannot be calculated yet.  
+  
+### Vartex covers  
+Imagine you need to install antivirus on computers on a network, so that each connection among computers has at least one of the 2 computers with antivirus.
+This is a vertex cover problem: a set of vertices so that every edge is connected to at least one of them.  
+As often, assuming we are minimizing these antivirus licenses, we want the **minimum vertex cover**.
+Once you find a vertex cover, the vertices which are not part of it are by definition an independent set. In fact, if they were connected, they would invalidate the vertex cover.  
+**The minimum vertex cover + the maximum independent set always sum up to the number of vertices.**  
 
-
-
+**Konig's theorem**: In a bipartite graph, the number of edges in a maximum matching equals the number of vertices in a minimum vertex cover.  
 
 
 
