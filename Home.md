@@ -166,7 +166,20 @@ Applications of graph coloring include scheduling (courses, flights, taxis, etc.
 <img width="290" height="180" alt="image" src="https://github.com/user-attachments/assets/03d4750a-3c02-4d55-a8b1-3793f3f154ce" />
 
 ### Cliques  
+We use the exampe of social graphs, where 2 vertices know each other is they are connected with each other (with a bi-directionsl edge).  
+A clique is a full graph inside a graph: a sub-set where each vertex is connected to all the others, i.e. a group of friends that know each other.  
+It can be useful to find the **maximum clique** within a graph:  
+<img width="330" height="250" alt="image" src="https://github.com/user-attachments/assets/fd029262-bc68-40dd-bb27-da0c60c9373e" />  
   
-..
+In the same graph, it can also be useful to find the maximum **independent set** = the biggest group of strangers, who don't know each other = each vertex is not connected to any of the others within that sub-set of the graph.  
+<img width="320" height="240" alt="image" src="https://github.com/user-attachments/assets/863d382f-5479-412d-9eb7-d84e44b87ec1" />  
+
+Their relation is that one of the complement of the other:  
+The maximum clique (or any clique) in a graph, corresponds to the maximum (or any) independent set in the complement of such graph.  
+i.e. if an edge exists in a graph, it doesn't exist in its complement, and vice-versa.  
+<img width="350" height="165" alt="image" src="https://github.com/user-attachments/assets/2b36ebfb-2e8e-40cf-8caa-7aad816f9004" />  
+  
+
+
 
 
