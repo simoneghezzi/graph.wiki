@@ -211,7 +211,15 @@ As often, assuming we are minimizing these antivirus licenses, we want the **min
 Once you find a vertex cover, the vertices which are not part of it are by definition an independent set. In fact, if they were connected, they would invalidate the vertex cover.  
 **The minimum vertex cover + the maximum independent set always sum up to the number of vertices.**  
 
-**Konig's theorem**: In a bipartite graph, the number of edges in a maximum matching equals the number of vertices in a minimum vertex cover.  
+**Konig's theorem**: In a bipartite graph, the number of edges in a maximum matching equals the number of vertices in a minimum vertex cover.   
+  
+
+### Networks  
+A network is composed of:  
+- a graph  
+- edge capacities  
+- source and destination  
+
 
 
 
